@@ -30,7 +30,19 @@ preferred-citation:
   conference:
     name: "International Conference on Machine Learning (ICML)"
   volume: 306
+  start: 120490
+  end: 120503
   publisher:
     name: "PMLR"
   year: 2026
-  url: "https://openreview.net/forum?id=uiMxVE16m3"
+  url: "https://proceedings.mlr.press/v306/thiel26a.html"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2611.36185"
+      description: "arXiv preprint (cs.LG)"
+    - type: url
+      value: "https://openreview.net/forum?id=uiMxVE16m3"
+      description: "OpenReview ICML 2026 forum"
+    - type: doi
+      value: "10.64898/2026.03.24.713963"
+      description: "bioRxiv preprint"

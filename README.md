@@ -4,6 +4,8 @@ Code for the ICML 2026 paper **Effects of Structural Reward Shaping on Biophysic
 
 Plasmid sequences must satisfy a set of strict biological requirements — a functional origin of replication, selectable markers, appropriate coding elements, and length compatible with transformation — to be viable in the lab. Standard language model fine-tuning does not naturally enforce these constraints. We apply Group Relative Policy Optimization (GRPO) to PlasmidGPT, an autoregressive DNA language model, against a multi-component reward that encodes these requirements via automated bioinformatics annotation (BLAST, AMRFinderPlus, Prodigal). The RL-trained model achieves a **71.6% QC pass rate** versus **4.3% for the pretrained baseline** (a ~17× improvement) across 8 prompts on 4,000 sequences, while retaining sequence diversity and matching real plasmid distributions on properties never directly rewarded.
 
+- **Paper (ICML 2026, PMLR 306:120490–120503):** [PMLR Proceedings](https://proceedings.mlr.press/v306/thiel26a.html) · [arXiv:2611.36185](https://arxiv.org/abs/2611.36185) ([HTML5](https://arxiv.org/html/2611.36185v1)) · [OpenReview (`uiMxVE16m3`)](https://openreview.net/forum?id=uiMxVE16m3) · [bioRxiv (`10.64898/2026.03.24.713963`)](https://doi.org/10.64898/2026.03.24.713963)
+
 ## Models
 
 | Model | Description | HF Hub |
@@ -74,13 +76,17 @@ Reference assets (ORI FASTA, annotation references) are not included in the repo
 
 ```bibtex
 @inproceedings{thiel2026plasmidrl,
-  title     = {Effects of Structural Reward Shaping on Biophysical Properties in {RL}-Trained Plasmid Generators},
-  author    = {Thiel, McClain and Cunningham, Angus G. and Barnes, Chris P.},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  series    = {Proceedings of Machine Learning Research},
-  volume    = {306},
-  year      = {2026},
-  publisher = {PMLR},
-  url       = {https://openreview.net/forum?id=uiMxVE16m3},
+  title         = {Effects of Structural Reward Shaping on Biophysical Properties in {RL}-Trained Plasmid Generators},
+  author        = {Thiel, McClain and Cunningham, Angus G. and Barnes, Chris P.},
+  booktitle     = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {306},
+  pages         = {120490--120503},
+  year          = {2026},
+  publisher     = {PMLR},
+  eprint        = {2611.36185},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://proceedings.mlr.press/v306/thiel26a.html},
 }
 ```
